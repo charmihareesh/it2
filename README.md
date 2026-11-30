@@ -6,3 +6,7 @@
 *Italic text*
 ***Bold and italic text***
 ~~~Strike through text~~~
+
+
+[Visit GitHub](https://github.com)
+
